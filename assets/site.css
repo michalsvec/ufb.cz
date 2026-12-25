@@ -1,0 +1,7 @@
+/* Background images set in the WordPress customizer */
+.hs-main-header,#hs-home-slider-section{background-image: url(../wp-content/uploads/2020/02/2020-02-16-12.png)}.hs-service-left-bg{ background-image:url(../wp-content/uploads/2020/02/69209690_4082634091774189_3417452241307566080_o-1.jpg);}#hs-counter-section{ background-image:url(../wp-content/uploads/2020/02/2020-02-16-6.png);}#hs-contact-section{ background-image:none;}
+
+/* Replaces the WordPress contact forms */
+.mail-cta{text-align:center;margin:30px 0}
+.mail-cta a{display:inline-block;padding:14px 28px;background:#EE3B24;color:#fff;font-weight:bold;text-decoration:none}
+.mail-cta a:hover,.mail-cta a:focus{background:#c92d18;color:#fff}
